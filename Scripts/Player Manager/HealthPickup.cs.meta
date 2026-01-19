@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 9979fbdb3ca6b2b4cb7e2001fd1ec165
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - pickupSoundClip: {fileID: 8300000, guid: 4d24975329921423b9c49a8807c8f508, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
